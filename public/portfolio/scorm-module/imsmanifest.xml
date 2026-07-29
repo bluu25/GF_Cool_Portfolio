@@ -1,0 +1,234 @@
+<?xml version="1.0" ?>
+<manifest
+  identifier="MPNVPZOQfPZkxaxfG6dqTS8EceM7jClm6n9kl9uV"
+  version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd"
+>
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location>
+  </metadata>
+  <organizations default="articulate_rise">
+      <organization identifier="articulate_rise">
+      <title>Emotional Professionalism</title>
+      <item identifier="i1" identifierref="r1" isvisible="true">
+        <title>Emotional Professionalism</title>
+        <adlcp:datafromlms>datafromlms</adlcp:datafromlms>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="scormdriver/indexAPI.html">
+      
+        <file href="scormcontent/lib/rise/826b5f06.js" />
+      
+        <file href="scormcontent/lib/rise/448f5fb8.js" />
+      
+        <file href="scormcontent/lib/rise/079c8ed5.css" />
+      
+        <file href="scormcontent/lib/learn_dist/entry.js" />
+      
+        <file href="scormcontent/lib/learn_dist/9b1f8619.js" />
+      
+        <file href="scormcontent/lib/learn_dist/a505eb4f.css" />
+      
+        <file href="scormcontent/lib/sandbox/sandbox.html" />
+      
+        <file href="scormcontent/lib/sandbox/c77685df.js" />
+      
+        <file href="scormcontent/lib/learn_dist/a9b6c0d9.js" />
+      
+        <file href="scormcontent/lib/sandbox/4adfab46.css" />
+      
+        <file href="scormcontent/lib/rise/02ce1b29.js" />
+      
+        <file href="scormcontent/lib/rise/1c558596.css" />
+      
+        <file href="scormcontent/lib/mondrian/entry.js" />
+      
+        <file href="scormcontent/lib/mondrian/dec9fc60.js" />
+      
+        <file href="scormcontent/lib/rise/81107718.js" />
+      
+        <file href="scormcontent/lib/rise/9aede266.ttf" />
+      
+        <file href="scormcontent/lib/rise/bff47411.woff" />
+      
+        <file href="scormcontent/lib/rise/9387d671.js" />
+      
+        <file href="scormcontent/lib/mondrian/cc1e2649.js" />
+      
+        <file href="scormcontent/lib/rise/2fc1c4cb.js" />
+      
+        <file href="scormcontent/lib/rise/d31f1128.js" />
+      
+        <file href="scormcontent/lib/mondrian/ca4b0356.js" />
+      
+        <file href="scormcontent/lib/mondrian/3868877e.js" />
+      
+        <file href="scormcontent/lib/mondrian/5d56aa22.js" />
+      
+        <file href="scormcontent/lib/rise/73f70fd2.js" />
+      
+        <file href="scormcontent/lib/rise/4fda90c0.js" />
+      
+        <file href="scormcontent/lib/rise/119e9e5e.js" />
+      
+        <file href="scormcontent/lib/rise/9c2e6167.js" />
+      
+        <file href="scormcontent/lib/rise/299f5ddb.js" />
+      
+        <file href="scormcontent/lib/rise/73bb0102.js" />
+      
+        <file href="scormcontent/lib/rise/f779400b.js" />
+      
+        <file href="scormcontent/lib/rise/d5450ae5.js" />
+      
+        <file href="scormcontent/lib/rise/b7e224f5.js" />
+      
+        <file href="scormcontent/lib/rise/b513cc18.js" />
+      
+        <file href="scormcontent/lib/rise/5cbe7573.js" />
+      
+        <file href="scormcontent/lib/rise/b2ff5e43.js" />
+      
+        <file href="scormcontent/lib/rise/9be97063.js" />
+      
+        <file href="scormcontent/lib/rise/a00c701f.js" />
+      
+        <file href="scormcontent/lib/rise/3b3fd66c.js" />
+      
+        <file href="scormdriver/driverOptions.js" />
+      
+        <file href="scormdriver/indexAPI.html" />
+      
+        <file href="scormdriver/goodbye.html" />
+      
+        <file href="scormcontent/assets/quote_background.jpg" />
+      
+        <file href="scormcontent/assets/ownership.png" />
+      
+        <file href="scormcontent/assets/ownership.jpg" />
+      
+        <file href="scormcontent/assets/ownership-1.jpg" />
+      
+        <file href="scormcontent/index.html" />
+      
+        <file href="scormdriver/lib/dist/5306ddc2.js" />
+      
+        <file href="scormcontent/lib/dist/f1c92d9b.js" />
+      
+        <file href="scormcontent/assets/ownership-1.png" />
+      
+        <file href="scormdriver/scormdriver.js" />
+      
+        <file href="scormcontent/assets/mountains.jpg" />
+      
+        <file href="scormdriver/lms-interface.js" />
+      
+        <file href="scormcontent/assets/Course%20Images.png" />
+      
+        <file href="scormdriver/browsersniff.js" />
+      
+        <file href="scormcontent/assets/hotel.jpg" />
+      
+        <file href="scormdriver/blank.html" />
+      
+        <file href="scormcontent/assets/ownership-2.jpg" />
+      
+        <file href="scormdriver/AICCComm.html" />
+      
+        <file href="scormcontent/assets/ownership-3.jpg" />
+      
+        <file href="scormcontent/assets/ownership-4.jpg" />
+      
+        <file href="scormdriver/auto-scripts/CourseExit.js" />
+      
+        <file href="scormcontent/assets/ownership-5.jpg" />
+      
+        <file href="scormcontent/assets/ownership-6.jpg" />
+      
+        <file href="scormcontent/assets/6200_full.png" />
+      
+        <file href="scormcontent/assets/6153_full.png" />
+      
+        <file href="scormcontent/assets/ownership-7.jpg" />
+      
+        <file href="scormdriver/auto-scripts/AutoCompleteSCO.js" />
+      
+        <file href="scormcontent/lib/fonts/Inter-Bold.woff" />
+      
+        <file href="scormcontent/assets/ownership-8.jpg" />
+      
+        <file href="scormcontent/assets/ownership-9.jpg" />
+      
+        <file href="scormcontent/lib/fonts/Merriweather-Black.woff" />
+      
+        <file href="scormcontent/assets/ownership-10.jpg" />
+      
+        <file href="scormcontent/assets/6147_full.png" />
+      
+        <file href="scormcontent/assets/6122_full.png" />
+      
+        <file href="scormdriver/auto-scripts/AutoBookmark.js" />
+      
+        <file href="scormcontent/assets/6105_full.png" />
+      
+        <file href="scormcontent/assets/Emotional%20Professionalism%20Recap.pdf" />
+      
+        <file href="scormcontent/assets/ownership-2.png" />
+      
+        <file href="scormcontent/lib/fonts/Lato2-Black.woff" />
+      
+        <file href="scormcontent/lib/fonts/Lato2-Light.woff" />
+      
+        <file href="scormcontent/assets/6109_full.png" />
+      
+        <file href="scormcontent/assets/6131_full.png" />
+      
+        <file href="scormcontent/assets/6129_full.png" />
+      
+        <file href="scormcontent/assets/ownership-11.jpg" />
+      
+        <file href="scormcontent/lib/fonts/Lato2-Regular.woff" />
+      
+        <file href="scormcontent/assets/6211_full.png" />
+      
+        <file href="scormcontent/assets/6197_full.png" />
+      
+        <file href="scormcontent/assets/ownership-12.jpg" />
+      
+        <file href="scormcontent/lib/fonts/Merriweather-Bold.woff" />
+      
+        <file href="scormcontent/lib/fonts/Inter-Medium.woff" />
+      
+        <file href="scormcontent/lib/fonts/Merriweather-Italic.woff" />
+      
+        <file href="scormcontent/assets/6142_full.png" />
+      
+        <file href="scormcontent/lib/fonts/Merriweather-Regular.woff" />
+      
+        <file href="scormcontent/lib/fonts/Inter-Regular.woff" />
+      
+        <file href="scormcontent/lib/fonts/Inter-Light.woff" />
+      
+        <file href="scormcontent/lib/fonts/Inter-Black.woff" />
+      
+        <file href="scormcontent/lib/fonts/Lato2-Italic.woff" />
+      
+        <file href="scormcontent/assets/6150_full.png" />
+      
+        <file href="scormcontent/lib/fonts/Lato2-Bold.woff" />
+      
+        <file href="scormcontent/lib/fonts/Merriweather-Light.woff" />
+      
+        <file href="scormcontent/runtime-data.js" />
+      
+    </resource>
+  </resources>
+</manifest>
