@@ -165,12 +165,12 @@ export function PortfolioPage() {
       </nav>
 
       <section className="hero-section" id="top">
-        <div className="hero-meta reveal"><span>01 / PORTFOLIO</span><span>2026</span></div>
+        <div className="hero-meta reveal"><span>01 / TIMELINE</span><span>2026</span></div>
         <div className="hero-name reveal"><NameDrawing /><CareerTimeline /></div>
         <div className="hero-bottom">
           <p className="hero-intro reveal">{portfolioContent.summary}</p>
           <a className="scroll-link reveal" href="#work">Selected work <span>↓</span></a>
-          <p className="hero-role reveal">{portfolioContent.role}<br />based in Chicago, IL</p>
+          <p className="hero-role reveal">{portfolioContent.role}<br />based in {portfolioContent.location}</p>
         </div>
       </section>
 
@@ -187,7 +187,7 @@ export function PortfolioPage() {
 
       <section className="about-section" id="about">
         <div className="section-label"><span>03</span><span>About</span></div>
-        <p className="about-copy reveal">I’m Michelle—a designer and creative developer interested in clear systems, bright ideas, and the satisfying details that make a site feel finished.</p>
+        <p className="about-copy reveal">{portfolioContent.about}</p>
         <a className="email-link reveal" href={`mailto:${portfolioContent.email}`}>{portfolioContent.email} <span>↗</span></a>
       </section>
 
